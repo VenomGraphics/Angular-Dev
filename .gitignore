@@ -1,0 +1,33 @@
+# Dependencies
+/node_modules/
+
+# Angular CLI cache and generated files
+/.angular/
+/dist/
+/out-tsc/
+/tmp/
+
+# Tests and coverage
+/coverage/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDEs
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# OS files
+.DS_Store
+Thumbs.db
